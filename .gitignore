@@ -1,4 +1,9 @@
-# Byte-compiled / optimized / DLL files
+# Local data directories
+data/
+Dataset/
+*.csv
+*.parquet
+
 __pycache__/
 *.py[codz]
 *$py.class

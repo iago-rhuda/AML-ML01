@@ -195,10 +195,14 @@ pip install -r requirements.txt
 2. Download `LI-Small_Trans.csv` (and optionally `HI-Small_Trans.csv`).
 3. Place the CSV files in a `Dataset/` folder at the project root or in your Google Drive (if using Google Colab). The `AMLDataLoader` in `aml_eda.py` automatically detects local folders and standard Google Drive paths.
 
-### 6. Run the EDA & Notebook
-- **Interactive Jupyter Notebook:**
+### 6. Run the EDA & Modeling Notebooks
+- **Exploratory Data Analysis Notebook:**
   ```bash
   jupyter notebook ML01_Project_EDA.ipynb
+  ```
+- **Rigorous Modeling & SMOTE Pipeline (Hayat & Magnier 2025 compliant):**
+  ```bash
+  jupyter notebook ML01_Project_Modeling.ipynb
   ```
 - **Python EDA Pipeline:**
   ```bash
